@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HOOPWITHOUBRE™️ - Basketball training programs that eliminate the guessing. Fix your weaknesses. Play with confidence. Train smarter.">
+  <title>HOOPWITHOUBRE™️ - Stop Guessing. Start Dominating.</title>
+  <style>
+    :root {
+      --primary: #E11D2E;
+      --primary-hover: #a01320;
+      --primary-light: rgba(225, 29, 46, 0.1);
+      --beginner: #22C55E;
+      --advanced: #F97316;
+      --pro: #E11D2E;
+      --black: #0F0F0F;
+      --white: #FFFFFF;
+      --gray-50: #FAFAFA;
+      --gray-100: #F5F5F5;
+      --gray-200: #ECECEC;
+      --gray-300: #E5E5E5;
+      --gray-400: #A3A3A3;
+      --gray-500: #737373;
+      --gray-600: #525252;
+      --gray-700: #404040;
+      --gray-800: #262626;
+      --gray-900: #171717;
+      --text: #0F0F0F;
+      --text-secondary: #525252;
+      --bg: #FFFFFF;
+      --bg-secondary: #FAFAFA;
+      --surface: #FFFFFF;
+      --border: #ECECEC;
+      --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+      --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+      --shadow-glow: 0 0 30px rgba(225, 29, 46, 0.15);
+    }
+
+    html[data-theme="dark"] {
+      --text: #FAFAFA;
+      --text-secondary: #A3A3A3;
+      --bg: #0F0F0F;
+      --bg-secondary: #171717;
+      --surface: #1A1A1A;
+      --border: #262626;
+      --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+      --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.3);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+      --shadow-glow: 0 0 30px rgba(225, 29, 46, 0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      max-width: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html[data-theme="dark"] nav {
+      background: rgba(15, 15, 15, 0.7);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-weight: 950;
+      font-size: 1.25rem;
+      letter-spacing: -0.8px;
+      color: var(--primary);
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .nav-logo small {
+      font-size: 0.55rem;
+      letter-spacing: 2px;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 3rem;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--primary);
+      transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .theme-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      color: var(--text-secondary);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 8px 12px;
+      margin-left: 1.5rem;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+    }
+
+    .theme-toggle:hover {
+      background: var(--bg-secondary);
+      color: var(--text);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        padding: 1rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-logo {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--black) 0%, #1a1a2e 100%);
+      color: white;
+      padding: clamp(70px, 12vw, 160px) 1.5rem clamp(60px, 9vw, 120px);
+      text-align: center;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      right: -10%;
+      width: 700px;
+      height: 700px;
+      max-width: 100%;
+      background: radial-gradient(circle, rgba(225, 29, 46, 0.15) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: floatSlow 28s infinite ease-in-out;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+      max-width: 100%;
+      background: radial-gradient(circle, rgba(225, 29, 46, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: floatSlow 32s infinite ease-in-out reverse;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(50px, -50px); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 960px;
+      width: 100%;
+      animation: fadeInUp 0.9s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 8px 16px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 2rem;
+      animation: fadeInUp 0.9s ease-out 0.1s backwards;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-badge span {
+      width: 6px;
+      height: 6px;
+      background: #22C55E;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw + 1.2rem, 4.5rem);
+      font-weight: 980;
+      margin-bottom: 1.5rem;
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      animation: fadeInUp 0.9s ease-out 0.15s backwards;
+    }
+
+    .hero h1 .highlight {
+      color: var(--primary);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero p {
+      font-size: clamp(0.95rem, 1vw + 0.7rem, 1.2rem);
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 2.5rem;
+      line-height: 1.8;
+      letter-spacing: 0.2px;
+      animation: fadeInUp 0.9s ease-out 0.2s backwards;
+    }
+
+    .hero-features {
+      display: flex;
+      justify-content: center;
+      gap: 2rem 3rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.9s ease-out 0.25s backwards;
+    }
+
+    .hero-feature-item {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .hero-feature-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--primary);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .cta-section {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.9s ease-out 0.3s backwards;
+    }
+
+    .cta-button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 16px 48px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      letter-spacing: 0.4px;
+      box-shadow: 0 12px 24px rgba(225, 29, 46, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .cta-button:hover::before {
+      transform: translateX(100%);
+    }
+
+    .cta-button:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(225, 29, 46, 0.4);
+      background: var(--primary-hover);
+    }
+
+    .cta-button:active {
+      transform: translateY(-2px);
+    }
+
+    .cta-secondary {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: white;
+      backdrop-filter: blur(10px);
+    }
+
+    .cta-secondary:hover {
+      background: rgba(255, 255, 255, 0.25);
+      border-color: rgba(255, 255, 255, 0.5);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      width: 100%;
+    }
+
+    /* Section */
+    section {
+      padding: clamp(60px, 9vw, 140px) 1.5rem;
+      position: relative;
+    }
+
+    section h2 {
+      font-size: clamp(1.6rem, 2.5vw + 1.1rem, 3rem);
+      font-weight: 980;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      letter-spacing: -1px;
+    }
+
+    section .section-subtitle {
+      text-align: center;
+      color: var(--text-secondary);
+      margin-bottom: 4.5rem;
+      font-size: clamp(0.95rem, 0.5vw + 0.8rem, 1.15rem);
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.8;
+      font-weight: 400;
+    }
+
+    .section-eyebrow {
+      display: block;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.9rem;
+    }
+
+    /* Programs Section */
+    .programs-section {
+      background: var(--bg);
+    }
+
+    .tier-group {
+      margin-bottom: 6rem;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .tier-header {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin-bottom: 0.75rem;
+      font-size: clamp(1.3rem, 1.5vw + 1rem, 2rem);
+      font-weight: 950;
+      letter-spacing: -0.5px;
+    }
+
+    .tier-subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 2.75rem;
+      margin-left: calc(48px + 1.2rem);
+    }
+
+    .tier-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      flex-shrink: 0;
+    }
+
+    .tier-badge.beginner {
+      background: rgba(34, 197, 94, 0.15);
+    }
+
+    .tier-badge.advanced {
+      background: rgba(249, 115, 22, 0.15);
+    }
+
+    .tier-badge.pro {
+      background: rgba(225, 29, 46, 0.15);
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+      gap: 3rem;
+    }
+
+    .program-card {
+      background: var(--surface);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+
+    .program-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--beginner), var(--advanced), var(--pro));
+      opacity: 0;
+      transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      pointer-events: none;
+      z-index: 1;
+      height: 3px;
+      top: 0;
+      width: 100%;
+    }
+
+    .program-card:hover::before {
+      opacity: 1;
+    }
+
+    .program-card:hover {
+      transform: translateY(-12px);
+      box-shadow: var(--shadow-xl), var(--shadow-glow);
+      border-color: var(--primary);
+    }
+
+    .program-thumbnail {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      height: auto;
+      background: #0a0a0a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px 16px 0 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .program-thumbnail::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.15), transparent);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .program-thumbnail::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0);
+      transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .program-card:hover .program-thumbnail::after {
+      background: rgba(0, 0, 0, 0.05);
+    }
+
+    .program-thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      position: relative;
+      z-index: 1;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .program-card:hover .program-thumbnail img {
+      transform: scale(1.035);
+    }
+
+    .program-thumbnail svg {
+      width: 90px;
+      height: 90px;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .program-card:hover .program-thumbnail svg {
+      transform: scale(1.08);
+    }
+
+    .program-content {
+      padding: 3rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      z-index: 2;
+    }
+
+    .program-badges {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .program-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 7px 16px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .program-badge.tier {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .program-badge.tier.advanced {
+      background: rgba(249, 115, 22, 0.15);
+      color: var(--advanced);
+    }
+
+    .program-badge.tier.pro {
+      background: rgba(225, 29, 46, 0.15);
+      color: var(--pro);
+    }
+
+    .program-badge.bestseller {
+      background: #FFD700;
+      color: #111;
+      font-weight: 800;
+    }
+
+    .program-badge.type {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .program-title {
+      font-size: 1.5rem;
+      font-weight: 850;
+      margin-bottom: 1rem;
+      color: var(--text);
+      line-height: 1.3;
+      letter-spacing: -0.3px;
+      transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .program-description {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+      line-height: 1.7;
+    }
+
+    .program-features {
+      list-style: none;
+      margin: 0 0 1.25rem;
+      padding: 0;
+    }
+
+    .program-features li {
+      color: var(--text);
+      margin-bottom: 10px;
+      font-size: .95rem;
+      font-weight: 500;
+    }
+
+    .program-features li:last-child {
+      margin-bottom: 0;
+    }
+
+    .program-features--included {
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tracker-bonus {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      background: linear-gradient(135deg, rgba(225, 29, 46, 0.08), rgba(225, 29, 46, 0.03));
+      border: 1px solid rgba(225, 29, 46, 0.25);
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    .tracker-bonus-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      background: rgba(225, 29, 46, 0.15);
+      border-radius: 10px;
+    }
+
+    .tracker-bonus-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .tracker-bonus-text strong {
+      color: var(--primary);
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+
+    .tracker-bonus-text span {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+
+    .program-price-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .program-price-original {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      text-decoration: line-through;
+      text-decoration-color: var(--text-secondary);
+      opacity: 0.7;
+    }
+
+    .program-price-save {
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--beginner);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    .program-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .program-price {
+      font-size: 1.8rem;
+      font-weight: 950;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+
+    .program-button {
+      background: var(--text);
+      color: white;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-align: center;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+      flex: 1;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    html[data-theme="dark"] .program-button {
+      background: white;
+      color: var(--black);
+    }
+
+    .program-button::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transform: translateX(-100%);
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .program-button:hover::before {
+      transform: translateX(100%);
+    }
+
+    .program-button:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .program-button:active {
+      transform: translateY(0);
+    }
+
+    /* Features Section */
+    .features-section {
+      background: linear-gradient(135deg, var(--black) 0%, #1a1a2e 100%);
+      color: white;
+      position: relative;
+    }
+
+    .features-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 50%, rgba(225, 29, 46, 0.08) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 80%, rgba(225, 29, 46, 0.06) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: 3rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .feature-card {
+      padding: 3rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+
+    .feature-card:hover {
+      background: rgba(225, 29, 46, 0.12);
+      border-color: var(--primary);
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(225, 29, 46, 0.2);
+    }
+
+    .feature-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 1.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(225, 29, 46, 0.15);
+      border-radius: 12px;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .feature-card:hover .feature-icon {
+      background: rgba(225, 29, 46, 0.25);
+      transform: scale(1.1);
+    }
+
+    .feature-icon svg {
+      width: 32px;
+      height: 32px;
+      stroke: var(--primary);
+      stroke-width: 1.5;
+    }
+
+    .feature-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+      font-weight: 850;
+      letter-spacing: -0.3px;
+    }
+
+    .feature-card p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    /* Trust section */
+    .trust-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust-section .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      backdrop-filter: none;
+    }
+
+    .trust-section .feature-card h3 {
+      color: var(--text);
+    }
+
+    .trust-section .feature-card p {
+      color: var(--text-secondary);
+    }
+
+    .trust-section .feature-card:hover {
+      background: var(--surface);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Mission Section */
+    .mission-section {
+      background: var(--bg);
+    }
+
+    .mission-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(1.75rem, 4vw, 4rem);
+      background: var(--surface);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      animation: fadeInUp 0.8s ease-out;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+    }
+
+    .mission-content p {
+      font-size: clamp(1.05rem, 1vw + 0.8rem, 1.25rem);
+      line-height: 1.9;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      background: var(--bg);
+    }
+
+    .faq-container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border-radius: 12px;
+      margin-bottom: 1.4rem;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid var(--border);
+    }
+
+    .faq-item:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary);
+    }
+
+    .faq-question {
+      background: var(--surface);
+      padding: 1.75rem 2rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      color: var(--text);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      border-bottom: 1px solid transparent;
+      font-size: clamp(0.95rem, 0.5vw + 0.8rem, 1.1rem);
+      letter-spacing: -0.2px;
+      user-select: none;
+      gap: 1rem;
+    }
+
+    .faq-question:hover {
+      background: var(--bg-secondary);
+      color: var(--primary);
+    }
+
+    .faq-question.active {
+      background: var(--primary-light);
+      border-bottom-color: var(--primary);
+      color: var(--text);
+    }
+
+    .faq-toggle {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      margin-left: 1rem;
+      flex-shrink: 0;
+    }
+
+    .faq-toggle svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 2.5;
+    }
+
+    .faq-question.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      background: var(--surface);
+      padding: 0 2rem;
+      max-height: 0;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      color: var(--text);
+    }
+
+    .faq-question.active + .faq-answer {
+      padding: 1.75rem 2rem;
+      max-height: 600px;
+    }
+
+    .faq-answer p {
+      line-height: 1.8;
+      font-size: 1rem;
+      color: var(--text-secondary);
+    }
+
+    /* Final CTA */
+    .final-cta {
+      background: linear-gradient(135deg, var(--black) 0%, #1a1a2e 100%);
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(225, 29, 46, 0.18) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .final-cta .container {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+    }
+
+    .final-cta h2 {
+      color: white;
+      margin-bottom: 1.25rem;
+    }
+
+    .final-cta p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: clamp(1rem, 0.5vw + 0.85rem, 1.15rem);
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+
+    .final-cta .cta-button {
+      display: inline-flex;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--black);
+      color: white;
+      padding: 4.5rem 1.5rem 3rem;
+      text-align: center;
+      position: relative;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 2rem;
+      right: 2rem;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    }
+
+    footer p {
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .footer-brand {
+      font-size: 1.7rem;
+      font-weight: 950;
+      color: var(--primary);
+      margin-top: 1.8rem;
+      letter-spacing: -0.6px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .programs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-badge {
+        margin-bottom: 1.25rem;
+      }
+
+      .hero-features {
+        gap: 1rem 1.5rem;
+        flex-direction: column;
+        margin-bottom: 2rem;
+      }
+
+      .cta-section {
+        gap: 0.8rem;
+      }
+
+      .cta-button {
+        padding: 14px 32px;
+        font-size: 0.95rem;
+      }
+
+      section .section-subtitle {
+        margin-bottom: 3rem;
+      }
+
+      .tier-subtitle {
+        margin-left: 0;
+        margin-bottom: 2.25rem;
+      }
+
+      .programs-grid {
+        gap: 2rem;
+      }
+
+      .program-content {
+        padding: 2rem;
+      }
+
+      .program-title {
+        font-size: 1.3rem;
+      }
+
+      .program-thumbnail svg {
+        width: 70px;
+        height: 70px;
+      }
+
+      .program-footer {
+        flex-direction: column;
+        align-items: stretch;
+        border-top: none;
+        padding-top: 0;
+        gap: 1rem;
+      }
+
+      .program-button {
+        width: 100%;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .feature-card {
+        padding: 2.5rem;
+      }
+
+      .nav-logo {
+        font-size: 1rem;
+      }
+
+      .nav-logo small {
+        font-size: 0.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .cta-button {
+        width: 100%;
+        padding: 14px 24px;
+      }
+
+      .cta-section {
+        flex-direction: column;
+      }
+
+      .program-price {
+        font-size: 1.5rem;
+      }
+
+      footer {
+        padding: 3rem 1.5rem 2rem;
+      }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary);
+      border-radius: 5px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Focus states for accessibility */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        HOOPWITHOUBRE™️
+        <small>Train Smarter. Play Better.</small>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#why">Why It Works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span></span>
+        For Players Serious About Changing Their Game
+      </div>
+      <h1><span class="highlight">The Complete Basketball Development System Trusted by Players Who Train With Purpose.</span></h1>
+
+      <p>
+        A complete basketball development system that combines elite skill training, structured progression, complete performance tracking, and basketball-specific strength —So every session moves you closer to becoming the player you know you can be.
+      </p>
+
+      <div class="hero-features">
+        <div class="hero-feature-item">
+          <div class="hero-feature-dot"></div>
+          <span>6 Complete Programs</span>
+        </div>
+        <div class="hero-feature-item">
+          <div class="hero-feature-dot"></div>
+          <span>Instant Access After Purchase</span>
+        </div>
+        <div class="hero-feature-item">
+          <div class="hero-feature-dot"></div>
+          <span>Lifetime Ownership—No Subscriptions</span>
+        </div>
+        <div class="hero-feature-item">
+          <div class="hero-feature-dot"></div>
+          <span>Work on Phone, Tablet, or Desktop</span>
+        </div>
+      </div>
+
+      <div class="cta-section">
+        <button class="cta-button" onclick="scrollToPrograms()">
+          <span>Find Your Tier</span>
+          <span>→</span>
+        </button>
+        <button class="cta-button cta-secondary" onclick="scrollToPrograms()">
+          See All Programs
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="programs-section" id="programs">
+    <div class="container">
+      <span class="section-eyebrow">The Programs</span>
+      <h2>Choose Where You Are. Get Where You Need to Be.</h2>
+      <p class="section-subtitle">Pick the tier that matches your current level. Follow the daily plan. Watch your game transform. No guessing, no wasted time, no random workouts.</p>
+      <div id="programs-container"></div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section" id="why">
+    <div class="container">
+      <span class="section-eyebrow" style="color: rgba(255,255,255,0.5);">How It Works</span>
+      <h2>What Sets HOOPWITHOUBRE™️ Apart</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 7V12L16 14"/>
+            </svg>
+          </div>
+          <h3>Basketball Skills. Basketball Strength.</h3>
+          <p>.Every drill inside these programs has one purpose: helping your training transfer to real competition. Ball handling under pressure. Shooting off the dribble. Finishing through contact. Lateral quickness. No outdated drills. No wasted reps. Just basketball training that shows up when the game starts.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L15.09 8.26H22L17.54 12.52L19.63 18.78L12 14.51L4.37 18.78L6.46 12.52L2 8.26H8.91L12 2Z"/>
+            </svg>
+          </div>
+          <h3>Progressive. Measurable. Real.</h3>
+          <p>Not just harder—smarter. Each week builds on the last. You have a baseline at day one, clear benchmarks at day 30, and concrete proof of improvement. You'll see gains in numbers and feel them on the court.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M3 12L9 6L15 12L21 6M3 19L9 13L15 19L21 13"/>
+            </svg>
+          </div>
+          <h3>A Real Plan. Not Motivation.</h3>
+          <p>Every day is laid out. You'll never wonder what to do next or question if you're training the right things. Just follow the plan and trust the process.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M8 12h8M12 8v8"/>
+            </svg>
+          </div>
+          <h3>Built for Serious Athletes Only</h3>
+          <p>This requires commitment. 60–90 minutes, five days a week. Real improvement doesn't happen with lazy training. If you're ready to put in real work, this delivers real results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="mission-section" id="mission">
+    <div class="container">
+      <span class="section-eyebrow">Why We Built This</span>
+      <h2>Our Mission</h2>
+      <div class="mission-content">
+        <p>Most talented players plateau. Not because they lack ability—because they lack direction. They train hard but random They improve… then plateau. They compete but never dominate. HOOPWITHOUBRE™️ closes that gap: structured, basketball-specific programs that tell you exactly what to train, every single day, so you improve on purpose instead of hoping it happens. Train With A System. Compete with confidence. Dominate on your terms.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <span class="section-eyebrow">Questions</span>
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>Who is this for?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>Any serious basketball player who wants a real plan instead of random workouts. Whether you're building fundamentals (Beginner tier) or preparing for elite-level competition (Pro tier), there's a program designed for your exact level and challenges.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>Do I need a gym?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>Beginner programs include home-or-gym options. Advanced and Pro programs are built around consistent gym access—that's what serious basketball training demands. Every program description tells you exactly what equipment you'll need before you buy.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>How much time do these take?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>60–90 minutes per session, five days a week, with built-in rest days. Real improvement requires real commitment. But every session has a clear purpose—you're never wasting time on random exercises.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>What exactly do I get?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>The complete training program (PDF), a day-by-day breakdown with exercise descriptions, performance testing protocols to establish your baseline, and a bonus progress tracker so you can measure improvement in black and white, not just feel.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>Is there a refund policy?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>If something's wrong with your purchase or you run into access issues, reach out to support and we'll make it right. We stand behind our work.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)" role="button" tabindex="0" aria-expanded="false">
+            <span>Can I use this program multiple times?</span>
+            <div class="faq-toggle">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <div class="faq-answer"><p>Yes. You own it for life. Revisit it next season, run through it again with different intensity, or reference specific sections anytime. No subscriptions, no expiring links, no getting locked out.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section class="trust-section">
+    <div class="container">
+      <span class="section-eyebrow">Before You Buy</span>
+      <h2>Buy With Complete Confidence</h2>
+      <p class="section-subtitle">
+        No subscriptions. No upsells. No hidden fees. Just a basketball training program you can start using in the next five minutes.
+      </p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>⚡ Instant Unlock</h3>
+          <p>Your program is ready the moment your payment clears. No waiting, no email delays. Download the PDF and start training today.</p>
+        </div>
+        <div class="feature-card">
+          <h3>♾️ Forever Access</h3>
+          <p>Buy once, keep forever. No monthly charges, no expiring links, no accounts that get deleted. This is yours to reference anytime, anywhere, forever.</p>
+        </div>
+        <div class="feature-card">
+          <h3>📱 Use Anywhere</h3>
+          <p>Your PDF works on your phone, tablet, laptop, or printed on paper. Take your training plan to the gym, the court, your living room—wherever you train.</p>
+        </div>
+        <div class="feature-card">
+          <h3>🔒 Secure Transaction</h3>
+          <p>Processed through Gumroad's secure checkout—the same platform used by creators and educators worldwide. Your information is safe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>You Already Know You Need a Better System.</h2>
+      <p>
+        Every day without a plan is a day your competition gets better. Stop training without direction. Stop losing games you should win. Pick your program, commit to the plan, and watch your game transform—not in months. In weeks.
+      </p>
+      <a href="#programs" class="cta-button">
+        Get Started Now →
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Train with system. Compete with confidence. Dominate with conviction.</p>
+    <div class="footer-brand">HOOPWITHOUBRE™️</div>
+  </footer>
+
+  <!-- Gumroad Data (injected server-side) -->
+  <script id="gumroad-data" type="application/json">
+  {
+    "products": [
+      {
+        "name": "30-Day Beginner Court Mastery™️ HOOPWITHOUBRE (Skills)",
+        "url": "https://gisaydid.gumroad.com/l/tgxkyp",
+        "price": "$24",
+        "originalPrice": "$49",
+        "native_type": "product",
+        "description": "Your handles disappear under pressure. Your shot's inconsistent in games. You hesitate instead of attacking. This 30-day system rebuilds your ball handling, shooting, and finishing so you stop playing scared and start playing confident.",
+        "thumbnail": "https://public-files.gumroad.com/rwrgdfpk39jlo0vfnvg5gesaovwq",
+        "keywords": ["Ball Handling Under Pressure", "Consistent Shooting", "Game-Speed Finishing", "Decision Making"]
+      },
+      {
+        "name": "30-Day Beginner Strength & Athletic Upgrade™️ HOOPWITHOUBRE (Strength)",
+        "url": "https://gisaydid.gumroad.com/l/ozjfr",
+        "price": "$19",
+        "originalPrice": "$39",
+        "native_type": "product",
+        "description": "You get pushed around in the paint. You get beaten off the dribble. You can't stay in front on defense. This 30-day program builds real basketball-specific strength and lateral quickness—so you're the more athletic player on every possession.",
+        "thumbnail": "https://public-files.gumroad.com/vqvwraopfau1ulaxdb2sv46jmnoi",
+        "keywords": ["Explosive Lower Body", "Lateral Quickness", "Game-Speed Conditioning", "Finishing Strength"]
+      },
+      {
+        "name": "8-Week Advanced Basketball Program™️ HOOPWITHOUBRE (Skills)",
+        "url": "https://gisaydid.gumroad.com/l/hmojec",
+        "price": "$34",
+        "originalPrice": "$69",
+        "native_type": "product",
+        "description": "You can score when you're open. But when the defense locks in, your offense evaporates. This 8-week program installs advanced handles, footwork, and shot creation so you can create your own shot—even off the dribble, even against pressure, even when you're being shadowed.",
+        "thumbnail": "https://public-files.gumroad.com/gg2xxtwm56vc7vrl0da41igz438l",
+        "keywords": ["Off-Dribble Creation", "Pressure Performance", "Elite Footwork", "Advanced Reads"]
+      },
+      {
+        "name": "8-Week Advanced Strength Program™️ HOOPWITHOUBRE (Strength)",
+        "url": "https://gisaydid.gumroad.com/l/bgusvp",
+        "price": "$29",
+        "originalPrice": "$59",
+        "native_type": "product",
+        "description": "You're strong enough to compete, but not strong enough to separate from your defender. This 8-week program builds explosive first step, finishing power through contact, and vertical jump—so you win the 50/50 plays that decide games.",
+        "thumbnail": "https://public-files.gumroad.com/015hn89cun5kmgf1xmvz54g8ozt6",
+        "keywords": ["Explosive First Step", "Vertical Power", "Contact Finishing", "Defensive Separation"]
+      },
+      {
+        "name": "8-Week Pro Basketball Program™️ HOOPWITHOUBRE (Skills)",
+        "url": "https://gisaydid.gumroad.com/l/llaonw",
+        "price": "$44",
+        "originalPrice": "$89",
+        "native_type": "product",
+        "description": "Talent isn't your problem. Execution under pressure is. This 8-week program sharpens your footwork, reading defenses, and shot efficiency so you perform when the game matters—not just in empty gyms.",
+        "thumbnail": "https://public-files.gumroad.com/wvkssnp3ias9wvoapzqdp5mn6nu5",
+        "keywords": ["Pressure Performance", "Advanced Footwork", "Elite Shot Efficiency", "Championship Execution"]
+      },
+      {
+        "name": "8-Week Pro Strength Program™️ HOOPWITHOUBRE (Strength)",
+        "url": "https://gisaydid.gumroad.com/l/bqmhgw",
+        "price": "$39",
+        "originalPrice": "$79",
+        "native_type": "product",
+        "description": "Elite athleticism doesn't stay elite unless you keep training for it. This 8-week program maintains your vertical power, lateral explosiveness, and conditioning all season long—so you finish games as strong as you started them.",
+        "thumbnail": "https://public-files.gumroad.com/xn20cy4w3xhdogasd8dt5ufshl5s",
+        "keywords": ["Season-Long Power", "Vertical Maintenance", "40-Minute Conditioning", "Elite Athleticism"]
+      }
+    ],
+    "posts": [],
+    "pages": []
+  }
+  </script>
+
+  <script>
+    // Icons
+    const icons = {
+      skills: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+      strength: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 8h12M8 8V6h8v2M6 8v8c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V8M9 12h1M14 12h1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+    };
+
+    // Theme Management
+    function initTheme() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      updateThemeButton(savedTheme);
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeButton(newTheme);
+    }
+
+    function updateThemeButton(theme) {
+      const button = document.querySelector('.theme-toggle');
+      button.textContent = theme === 'light' ? '🌙' : '☀️';
+    }
+
+    // Render Programs
+    function renderPrograms() {
+      const gumroadData = JSON.parse(document.getElementById('gumroad-data').textContent);
+      const container = document.getElementById('programs-container');
+
+      const tiers = {
+        beginner: { label: 'Beginner', products: [], badgeColor: 'beginner' },
+        advanced: { label: 'Advanced', products: [], badgeColor: 'advanced' },
+        pro: { label: 'Pro', products: [], badgeColor: 'pro' }
+      };
+
+      gumroadData.products.forEach(product => {
+        if (product.name.includes('Beginner')) {
+          tiers.beginner.products.push(product);
+        } else if (product.name.includes('Advanced')) {
+          tiers.advanced.products.push(product);
+        } else if (product.name.includes('Pro')) {
+          tiers.pro.products.push(product);
+        }
+      });
+
+      let html = '';
+      const tierEmojis = ['🏀', '🔥', '👑'];
+      const tierSubtitles = {
+        beginner: 'Building fundamentals and breaking bad habits—the foundation everything else is built on.',
+        advanced: 'Separating yourself from good players. Getting into the conversations that matter.',
+        pro: 'Performing when games matter most. Being the player your team needs in critical moments.'
+      };
+      let index = 0;
+
+      Object.values(tiers).forEach(tier => {
+        if (tier.products.length > 0) {
+          const tierKey = tier.label.toLowerCase();
+          html += `
+            <div class="tier-group">
+              <div class="tier-header">
+                <div class="tier-badge ${tier.badgeColor.toLowerCase()}">${tierEmojis[index]}</div>
+                ${tier.label}
+              </div>
+              <p class="tier-subtitle">${tierSubtitles[tierKey] || ''}</p>
+              <div class="programs-grid">
+                ${tier.products.map(product => {
+                  const isSkills = product.name.includes('Skills') || product.name.includes('Court Mastery') || product.name.includes('Basketball Program');
+                  const typeLabel = isSkills ? 'Skills' : 'Strength';
+                  const isBestSeller = product.name.includes('8-Week Advanced Basketball Program');
+
+                  return `
+                    <div class="program-card">
+                      <div class="program-thumbnail">
+                        <img src="${product.thumbnail}" alt="${product.name}" loading="lazy">
+                      </div>
+
+                      <div class="program-content">
+                        <div class="program-badges">
+                          ${isBestSeller ? '<span class="program-badge bestseller">🔥 BEST SELLER</span>' : ''}
+                          <span class="program-badge tier ${tier.badgeColor.toLowerCase()}">${tier.label}</span>
+                          <span class="program-badge type">${typeLabel}</span>
+                        </div>
+                        <h3 class="program-title">${product.name}</h3>
+                        <p class="program-description">${product.description}</p>
+                        <ul class="program-features program-features--highlights">
+                          ${(product.keywords || []).map(word => `<li>✓ ${word}</li>`).join('')}
+                        </ul>
+                        <ul class="program-features program-features--included">
+                          <li>✓ Complete Training Program (PDF)</li>
+                          <li>✓ Day-by-Day Breakdown</li>
+                          <li>✓ Performance Testing Protocol</li>
+                          <li>✓ Lifetime Access</li>
+                        </ul>
+                        <div class="tracker-bonus">
+                          <div class="tracker-bonus-icon">📊</div>
+                          <div class="tracker-bonus-text">
+                            <strong>Bonus: Progress Tracker</strong>
+                            <span>See measurable improvements week to week</span>
+                          </div>
+                        </div>
+                        <div class="program-footer">
+                          <div class="program-price-wrap">
+                            ${product.originalPrice ? `<span class="program-price-original">${product.originalPrice}</span>` : ''}
+                            <div class="program-price">${product.price}</div>
+                            ${product.originalPrice ? `<span class="program-price-save">Save ${Math.round((1 - parseFloat(product.price.replace('$','')) / parseFloat(product.originalPrice.replace('$',''))) * 100)}%</span>` : ''}
+                          </div>
+                          <a href="${product.url}" class="program-button">Get Access</a>
+                        </div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+          index++;
+        }
+      });
+
+      container.innerHTML = html;
+    }
+
+    // FAQ Toggle
+    function toggleFAQ(element) {
+      element.classList.toggle('active');
+      element.setAttribute('aria-expanded', element.classList.contains('active'));
+    }
+
+    // Scroll to Programs
+    function scrollToPrograms() {
+      document.getElementById('programs').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Initialize
+    initTheme();
+    renderPrograms();
+
+    // Keyboard navigation for FAQ
+    document.addEventListener('keydown', (e) => {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('faq-question')) {
+        e.preventDefault();
+        toggleFAQ(e.target);
+      }
+    });
+  </script>
+
+</body>
+</html>
